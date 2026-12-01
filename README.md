@@ -1,12 +1,6 @@
-# Equipe 10 - Gradius I
-Clément ALEXANDRE
-Amaury DE VALICOURT
-Lucas GAILLETON
-Erwan FONTAINE
-Dario NONIS
+# Équipe 10 - Gradius
 
 ## Lancement du jeu
-
 Pour lancer le jeu, se placer dans le répertoire gradius, source du projet, utiliser les commandes make compile (ou make) puis make run. make clean peut être utiliser pour nettoyer les fichiers compilé. 
 S'il y a une erreur au niveau du parser, il faut mettre le dossier *PARSER* en dossier source. 
 
@@ -21,6 +15,12 @@ En jeu, pour se déplacer, il faut utiliser la croix directionnelle et, pour tir
 Une fois la partie terminé, il est possible de relancer le jeu sans quitter. 
 Pour quitter le jeu, il faut arrêter l’exécution du code ou appuyer sur la croix de la fenêtre.
 
-## Vidéo
-
+## Vidéo de présentation (rendu final)
 https://youtu.be/4kqE_eeBQy0
+
+## Crédits
+- Clément ALEXANDRE
+- Amaury DE VALICOURT
+- Lucas GAILLETON
+- Erwan FONTAINE
+- Dario NONIS
